@@ -30,7 +30,7 @@
 <br />
 
 <details>
-    <summary>--------------------------------------------- 🇺🇸 🇺🇸 🇺🇸 ENGLISH 🇺🇸 🇺🇸 🇺🇸 ---------------------------------------------</summary>
+    <summary>--------------------------------------------- <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1fa-1f1f8.png" width="20"> <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1fa-1f1f8.png" width="20"> <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1fa-1f1f8.png" width="20"> ENGLISH <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1fa-1f1f8.png" width="20"> <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1fa-1f1f8.png" width="20"> <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1fa-1f1f8.png" width="20">---------------------------------------------</summary>
     <br />
 
 ## Visual directory and file structure generator.
@@ -66,7 +66,7 @@ For Windows: `pyinstaller --onefile --windowed --icon=app.ico DirTreeGenerator.p
 </details>
 
 <details>
-    <summary>--------------------------------------------- 🇷🇺 🇷🇺 🇷🇺 RUSSIAN 🇷🇺 🇷🇺 🇷🇺 ---------------------------------------------</summary>
+    <summary>--------------------------------------------- <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png" width="20"> <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png" width="20"> <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png" width="20"> RUSSIAN <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png" width="20"> <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png" width="20"> <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png" width="20">---------------------------------------------</summary>
     <br />
 
 ## Генератор визуальной структуры каталогов и файлов.
