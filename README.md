@@ -30,7 +30,7 @@
 <br />
 
 <details>
-    <summary>---------------------------------------------:us: :us: :us: ENGLISH :us: :us: :us:---------------------------------------------</summary>
+    <summary>--------------------------------------------- us us us ENGLISH us us us ---------------------------------------------</summary>
     <br />
 
 ## Visual directory and file structure generator.
@@ -66,7 +66,7 @@ For Windows: `pyinstaller --onefile --windowed --icon=app.ico DirTreeGenerator.p
 </details>
 
 <details>
-    <summary>---------------------------------------------:ru: :ru: :ru: RUSSIAN :ru: :ru: :ru:---------------------------------------------</summary>
+    <summary>--------------------------------------------- ru ru ru RUSSIAN ru ru ru ---------------------------------------------</summary>
     <br />
 
 ## Генератор визуальной структуры каталогов и файлов.
